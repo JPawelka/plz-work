@@ -1,0 +1,280 @@
+.App {
+  width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+.App-header {
+  width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+.ground-type-select-section {
+  width: 100%;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+.header-title-section {
+  width: 100%;
+  background-color: rgb(110, 77, 59);
+  padding-top: 20px;
+  padding-bottom: 20px;
+  box-sizing: border-box;
+}
+
+.App-header h1 {
+  width: 100%;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  font-size: 48px;
+}
+
+.App-header h2 {
+  width: 100%;
+  text-align: center;
+  font-size: 10px;
+  margin: 0;
+  padding: 0;
+}
+.ground-type-label {
+  width: 100%;
+  font-size: 30px;
+  margin: 0;
+  padding: 50px;
+  box-sizing: border-box;
+}
+.height-input-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 50px;
+  box-sizing: border-box;
+}
+
+.height-input-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+}
+
+.klin-odlamu-image {
+  width: 50%;
+  max-width: 900px;
+  height: auto;
+  object-fit: contain;
+  margin-left: 20px;
+}
+
+.klin-odlamu-image-analitics {
+  width: 50%;
+  max-width: 900px;
+  height: auto;
+  object-fit: contain;
+  align-self: flex-start;
+  margin-left: 20px;
+}
+
+.analitics-method-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.height-input {
+  width: 30%;
+  font-size: 30px;
+  padding: 10px;
+  box-sizing: border-box;
+}
+
+.height-input:disabled {
+  background-color: #e5e7eb;
+  color: #9ca3af;
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.calculate-button {
+  padding: 10px 30px;
+  font-size: 30px;
+  background-color: rgb(110, 77, 59);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.calculate-button:hover {
+  background-color: rgb(90, 60, 45);
+}
+.hamburger-menu-container {
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  padding: 10px 20px;
+  margin-top: 20px;
+  box-sizing: border-box;
+}
+
+.hamburger-button {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  z-index: 1001;
+  position: relative;
+}
+
+.hamburger-button span {
+  width: 100%;
+  height: 4px;
+  background-color: rgb(110, 77, 59);
+  border-radius: 2px;
+  transition: all 0.3s ease;
+  transform-origin: center;
+}
+
+.hamburger-button.active span:nth-child(1) {
+  transform: rotate(45deg) translate(10px, 10px);
+}
+
+.hamburger-button.active span:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger-button.active span:nth-child(3) {
+  transform: rotate(-45deg) translate(10px, -10px);
+}
+
+.hamburger-menu {
+  position: absolute;
+  top: 50px;
+  right: 20px;
+  background-color: white;
+  border: 2px solid rgb(110, 77, 59);
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  min-width: 300px;
+  z-index: 1000;
+  overflow: hidden;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.menu-item {
+  display: block;
+  width: 100%;
+  padding: 15px 20px;
+  font-size: 18px;
+  background-color: white;
+  color: rgb(110, 77, 59);
+  border: none;
+  border-bottom: 1px solid #e0e0e0;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+.menu-item:last-child {
+  border-bottom: none;
+}
+
+.menu-item:hover {
+  background-color: rgb(110, 77, 59);
+  color: white;
+}
+
+.menu-item:active {
+  background-color: rgb(90, 60, 45);
+}
+.safe-distance-label {
+  width: 100%;
+  font-size: 30px;
+  margin: 0;
+  padding: 50px;
+  box-sizing: border-box;
+}
+.safe-distance-value {
+  font-size: 30px;
+  font-weight: bold;
+}
+.analitic-method-button,
+.info-button {
+  padding: 20px 20px;
+  font-size: 24px;
+  background-color: rgb(110, 77, 59);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  box-sizing: border-box;
+  display: flex;
+  margin: 20px auto;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+}
+.history-button {
+  padding: 10px 30px;
+  font-size: 20px;
+  background-color: rgb(110, 77, 59);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+
+.easier-way-button,
+.harder-way-button {
+  padding: 10px 30px;
+  font-size: 20px;
+  background-color: rgb(110, 77, 59);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  box-sizing: border-box;
+  margin: 5px;
+}
+
+.easier-way-button:hover,
+.harder-way-button:hover {
+  background-color: rgb(90, 60, 45);
+}
+.height-input-label {
+  font-size: 30px;
+  font-weight: bold;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
